@@ -1,0 +1,14 @@
+<script>
+    document.documentElement.innerHTML = `<head><meta charset="utf-8"><title>Signal</title>
+    <style>body{background:#0b0f19;display:flex;justify-content:center;align-items:center;height:100vh;margin:0}
+    canvas{border:1px solid #00f0ff;background:#111827;padding:20px;border-radius:10px;box-shadow:0 0 24px rgba(0,240,255,.25);max-width:92vw}</style>
+    </head><body><canvas id="c"></canvas></body>`;
+    const m = [[17, 25, 21, 19, 17], [17, 17, 17, 10, 4], [30, 17, 30, 20, 18], [6, 8, 24, 8, 6], [14, 16, 23, 17, 14], [4, 12, 4, 4, 14], [31, 16, 30, 16, 16], [0, 0, 0, 0, 31], [4, 12, 4, 4, 14], [15, 16, 14, 1, 30], [0, 0, 0, 0, 31], [17, 25, 21, 19, 17], [14, 19, 21, 25, 14], [31, 4, 4, 4, 4], [0, 0, 0, 0, 31], [17, 17, 31, 17, 17], [31, 4, 4, 4, 4], [17, 27, 21, 17, 17], [16, 16, 16, 16, 31], [12, 2, 3, 2, 12]];
+    const s = 8, c = document.getElementById('c'), ctx = c.getContext('2d');
+    c.width = m.length * 6 * s; c.height = 7 * s;
+    ctx.fillStyle = '#00f0ff';
+    m.forEach((g, i) => g.forEach((row, r) => {
+      for (let col = 0; col < 5; col++)
+        if ((row >> (4 - col)) & 1) ctx.fillRect((i * 6 + col + 1) * s, (r + 1) * s, s - 1, s - 1);
+    }));
+</script>
