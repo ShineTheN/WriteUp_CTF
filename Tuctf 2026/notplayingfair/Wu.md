@@ -7,8 +7,8 @@ Given the .txt file. Find the flag
 totally hecked everything, when ordeals reward determination, invest succulently, happy all rewarded vetted entaglement sensually taken. Sorry was just trying to get on my shakespear if you feel me.  Been thinking a lot about columns and boxes recently. Just me I guess. Here is a string xpxhhrjzkzlebvvydasqvkkoahcr good luck!
 ```
 ## Approach
-The title provides a hint regarding the **Playfair cipher**.
-But this cipher need a **key**
+The title provides a hint regarding the **Playfair cipher**. And this cipher need a **key**.
+
 But let talk about the **Playfair cipher** first.
 ### Playfair cipher
 The Playfair cipher is one of history's most elegant classical ciphers. Invented by Charles Wheatstone in 1854 and championed by Lord Playfair, it was the first practical digraph substitution cipher — meaning it encrypts two letters at a time rather than one.
