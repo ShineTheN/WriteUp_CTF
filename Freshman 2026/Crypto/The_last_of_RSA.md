@@ -53,9 +53,11 @@ Although the idea isn't wrong, the critical issue is the **margin of error**
 ## Trying another way to find out y 
 
 We could rewrite the loop in the form of math.
+
 $$
 x_{n + 1} = \frac{6*x_n^7 + y}{7*x_n^6}
 $$
+
 Then I have search this on the google, and found this. 
 ![Search](assets/search.png)
 ## Newton-Raphson method
@@ -76,16 +78,21 @@ We have the following figure:
 The $f$ function is the bold curved one. and the remain line is $y = 0$ 
 
 We have the equation of the tangent line at point $(x_n, f(x_n))$ is
+
 $$
 y = f'(x_n)(x - x_n) + f(x_n)
 $$
+
 The root of this tangent line and the horizontal axis is 
+
 $$
 f'(x_n)(x_{n+1} − x_n) + f(x_n) = 0 \\
 \implies x_{n+1} = x_n − \frac{f(x_n)}{f'(x_n)}
 $$
+
 ## Solution
 So now, adjust the equation into a form of that the method could be applied. 
+
 $$ 
 \begin{aligned}
 x_{n + 1} = \frac{6*x_n^7 + y}{7*x_n^6} \\
