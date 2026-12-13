@@ -55,7 +55,7 @@ Although the idea isn't wrong, the critical issue is the **margin of error**
 We could rewrite the loop in the form of math.
 
 $$
-x_{n + 1} = \frac{6*x_n^7 + y}{7*x_n^6}
+x_{n + 1} = \frac{6x_n^7 + y}{7x_n^6}
 $$
 
 Then I have search this on the google, and found this. 
@@ -95,12 +95,12 @@ So now, adjust the equation into a form of that the method could be applied.
 
 $$ 
 \begin{aligned}
-x_{n + 1} = \frac{6*x_n^7 + y}{7*x_n^6} \\
-\implies x_{n + 1} = x_n - \frac{x_n^7}{7*x_n^6} 
+x_{n + 1} = \frac{6x_n^7 + y}{7x_n^6} \\
+\implies x_{n + 1} = x_n - \frac{x_n^7}{7x_n^6} 
 \end{aligned} 
 $$
 
-So the initial function must be $f(x) = x^7 - y$ and $f'(x) = 7*x^6$, which is really reasonable.
+So the initial function must be $f(x) = x^7 - y$ and $f'(x) = 7x^6$, which is really reasonable.
 
 The root of $f(x)$ is where $x = y^{1/7}$. Because $x$ approaches a large number, $y$ would gradually become $x^7$.
 
