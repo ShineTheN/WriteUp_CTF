@@ -100,7 +100,7 @@ x_{n + 1} = \frac{6x_n^7 + y}{7x_n^6} \\
 \end{aligned} 
 $$
 
-So the initial function must be $f(x) = x^7 - y$ and $f'(x) = 7x^6$, which is really reasonable.
+So the initial function must be $f(x) = x^7 - y$ and ${f'}(x) = 7x^6$, which is really reasonable.
 
 The root of $f(x)$ is where $x = y^{1/7}$. Because $x$ approaches a large number, $y$ would gradually become $x^7$.
 
