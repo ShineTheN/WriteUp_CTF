@@ -3,7 +3,7 @@
 ### Writer: Shine
 
 ## Challenge brief
-The challenge require decrypt a flag with ARC4 RSA, and give `n` and `x`.
+The challenge require decrypt a flag with ARC4, and give `n` and `x`.
 
 It also give `output.txt` containing `n`, `x` and the encrypted flag. 
 ## Approach
