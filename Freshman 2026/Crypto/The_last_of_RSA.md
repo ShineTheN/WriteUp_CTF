@@ -73,6 +73,7 @@ $$
 
 ### Proof:
 We have the following figure:
+
 ![Geo](assets/geo.png)
 
 The $f$ function is the bold curved one. and the remain line is $y = 0$ 
